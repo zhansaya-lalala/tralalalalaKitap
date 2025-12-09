@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Кітап беру процесі (Жаңартылған)</title>
+<style>
+  svg { background: #fff3e0; border: 1px solid #ccc; }
+  rect, polygon, ellipse { fill: #ffe0b2; stroke: #ff5722; stroke-width: 2; }
+  text { font-family: Arial, sans-serif; font-size: 14px; }
+  line { stroke: #ff5722; stroke-width: 2; marker-end: url(#arrow); }
+</style>
+</head>
+<body>
+
+<svg width="650" height="750">
+ 
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="10" refY="5"
+            orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L10,5 L0,10 L2,5 z" fill="#ff5722" />
+    </marker>
+  </defs>
+
+  <!-- Старт -->
+  <ellipse cx="325" cy="40" rx="85" ry="25"/>
+  <text x="325" y="45" text-anchor="middle">Бастау</text>
+
+  <!-- Кітап атауын сұрау -->
+  <rect x="175" y="100" width="300" height="50"/>
+  <text x="325" y="130" text-anchor="middle">Кітап атауын сұрау</text>
+  <line x1="325" y1="65" x2="325" y2="100"/>
+
+  <!-- Кітап бар-жоғын тексеру -->
+  <rect x="175" y="180" width="300" height="50"/>
+  <text x="325" y="210" text-anchor="middle">Кітап бар-жоғын тексеру</text>
+  <line x1="325" y1="150" x2="325" y2="180"/>
+
+  <!-- Шешім: Кітап бар ма? -->
+  <polygon points="325,260 275,300 325,340 375,300"/>
+  <text x="325" y="300" text-anchor="middle">Кітап бар ма?</text>
+  <line x1="325" y1="230" x2="325" y2="260"/>
+
+  <!-- Егер жоқ болса -->
+  <rect x="100" y="370" width="200" height="50"/>
+  <text x="200" y="400" text-anchor="middle">«Кітап жоқ» хабарлау</text>
+  <line x1="300" y1="340" x2="200" y2="370"/>
+
+  <!-- Егер бар болса -->
+  <rect x="375" y="370" width="200" height="50"/>
+  <text x="475" y="400" text-anchor="middle">Оқырманның қарызы бар ма?</text>
+  <line x1="375" y1="340" x2="475" y2="370"/>
+
+  <!-- Қарыз жоқ -->
+  <rect x="375" y="450" width="200" height="50"/>
+  <text x="475" y="480" text-anchor="middle">Кітап беру және тіркеу</text>
+  <line x1="475" y1="420" x2="475" y2="450"/>
+
+  <!-- Аяқтау -->
+  <ellipse cx="325" cy="550" rx="85" ry="25"/>
+  <text x="325" y="555" text-anchor="middle">Аяқтау</text>
+  <line x1="200" y1="420" x2="325" y2="525"/>
+  <line x1="475" y1="500" x2="325" y2="525"/>
+
+</svg>
+
+</body>
+</html>
